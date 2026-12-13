@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Pavan-16435/teddy/tree/master/0020-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/Pavan-16435/teddy/tree/master/0205-isomorphic-strings) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Pavan-16435/teddy/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1844-replace-all-digits-with-characters](https://github.com/Pavan-16435/teddy/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Pavan-16435/teddy/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Pavan-16435/teddy/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Pavan-16435/teddy/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
