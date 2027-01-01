@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pavan-16435/teddy/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Pavan-16435/teddy/tree/master/0278-first-bad-version) |
 | [3934-smallest-unique-subarray](https://github.com/Pavan-16435/teddy/tree/master/3934-smallest-unique-subarray) |
 ## Sorting
 |  |
@@ -271,4 +272,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Pavan-16435/teddy/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Pavan-16435/teddy/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
